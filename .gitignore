@@ -1,0 +1,9 @@
+build/
+sdkconfig
+*.pyc
+__pycache__/
+*.log
+.vscode/
+*.swp
+*.swo
+*~
